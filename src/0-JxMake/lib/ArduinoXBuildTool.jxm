@@ -220,8 +220,8 @@ endfunction
 
 ##### ??? TODO : Add some more utility functions ??? #####
 (*
-/opt/arduino-cli_0.33.1_Linux_64bit/arduino-cli core update-index
-Z:/arduino-cli_0.33.1_Windows_64bit/arduino-cli core update-index
+/opt/arduino-cli_1.6.0_Linux_64bit/arduino-cli core update-index
+Z:/arduino-cli_1.6.0_Windows_64bit/arduino-cli core update-index
 
 arduino-cli config dump --verbose
 
@@ -480,8 +480,8 @@ endfunction
       }
     }
 
-/opt/arduino-cli_0.33.1_Linux_64bit/arduino-cli board list --discovery-timeout 3s
-Z:/arduino-cli_0.33.1_Windows_64bit/arduino-cli board list --discovery-timeout 3s
+/opt/arduino-cli_1.6.0_Linux_64bit/arduino-cli board list --discovery-timeout 3s
+Z:/arduino-cli_1.6.0_Windows_64bit/arduino-cli board list --discovery-timeout 3s
     Port          Protocol Type             Board Name                   FQBN                      Core
     /dev/ttyUSB0  serial   Serial Port(USB) Unknown
     192.168.1.111 network  Network Port     NodeMCU 1.0 (ESP-12E Module) esp8266:esp8266:nodemcuv2 esp8266:esp8266

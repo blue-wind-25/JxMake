@@ -57,7 +57,7 @@ H_LINE := "$(C_CYAN)------------------------------------------------------------
 ##### The default target
 GP_FMT := "␣%$(PLEN_1)s␣%$(PLEN_2)s"
 FORMAT := "$(GP_FMT)$(GP_FMT)$(GP_FMT)"
-default:
+default list help:
 	@echo -e "$(C_WHITE)Available Targets$(C_RESET)"
 	@echo
 	@printf "$(C_GREEN)$(subst ␣, ,$(FORMAT))$(C_RESET)\n" run rjar lib clib xlib

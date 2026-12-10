@@ -10,6 +10,23 @@ JxMake Release Changelog
 ***
 
 
+Technical Preview 4 (TP4)
+-------------------------
+
+### Primary Application
+
++ Not yet.
+
+### Hardware (Schematics, PCB Designs, Bootloaders, and Firmwares)
+
++ Not yet.
+
+### Utilities & Tools
+
++ Not yet.
+
+****
+
 Technical Preview 3 (TP3)
 -------------------------
 

@@ -327,7 +327,7 @@ wdi: jar
 
 ##### Build distribution
 ##### !!! NOTE : Synchronize with 'jxm/SysUtil.java' !!!
-DIST_VER = 0.9.9-tp3
+DIST_VER = 0.9.9-tp4
 DIST_DIR = ../dist_build
 
 fjar:

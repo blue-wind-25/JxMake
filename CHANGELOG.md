@@ -29,10 +29,6 @@ Technical Preview 3 (TP3)
 
 + Various enhancements, bug fixes, and cleanups.
 
-### Hardware (Schematics, PCB Designs, Bootloaders, and Firmwares)
-
-+ Not yet.
-
 ### Utilities & Tools
 
 + Enhanced and bug‑fixed the Python‑based documentation server in `util/MDXplorer`.

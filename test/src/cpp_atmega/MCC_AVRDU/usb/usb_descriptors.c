@@ -199,6 +199,11 @@ static USB_STRING_LANG_ID_DESCRIPTOR_t langIDDescriptor  = {
     {LANG_EN_US},
 };
 
+#if defined(__GNUC__) && (__GNUC__ >= 15)
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wunterminated-string-initialization"
+#endif
+
 static USB_APPLICATION_STRING_DESCRIPTORS_t stringDescriptors = {
     .manufacturer_header =
     {
@@ -219,6 +224,10 @@ static USB_APPLICATION_STRING_DESCRIPTORS_t stringDescriptors = {
     },
     .serial = STRING_SERIAL,
 };
+
+#if defined(__GNUC__) && (__GNUC__ >= 15)
+#pragma GCC diagnostic pop
+#endif
 
 USB_DESCRIPTOR_POINTERS_t descriptorPointers = {
     .devicePtr = (USB_DEVICE_DESCRIPTOR_t *) & deviceDescriptor,

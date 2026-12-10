@@ -32,23 +32,46 @@ rm file_list.txt
 *)
 
 #(*
+# Prefer AVR-GCC 13.x for this MCU families - although AVR-GCC 10+ should work
 EXCLUDE_AVR_GCC_CUSTOM_DIRS_ALL := $ftpseps( { \
+    '/opt/avr-gcc-4.4.2'                       \
+    '/opt/avr-gcc-8.3.0-x64-linux'             \
+    '/opt/avr-gcc-9.2.0-x64-linux'             \
+    '/opt/avr-gcc-10.1.0-x64-linux'            \
     '/opt/avr-gcc-11.1.0-x64-linux'            \
     '/opt/avr-gcc-12.1.0-x64-linux'            \
+  (*'/opt/avr-gcc-13.2.0-x64-linux'*)          \
     '/opt/avr-gcc-14.1.0-x64-linux'            \
     '/opt/avr-gcc-15.2.0-x64-linux'            \
+    '/opt/avr-gcc-16.1.0-x64-linux'            \
 } )
 
+# Prefer AVR-GCC 12.x and 13.x for this MCU family - although AVR-GCC 12+ should work
 EXCLUDE_AVR_GCC_CUSTOM_DIRS_DU := $ftpseps( {  \
+    '/opt/avr-gcc-4.4.2'                       \
+    '/opt/avr-gcc-8.3.0-x64-linux'             \
+    '/opt/avr-gcc-9.2.0-x64-linux'             \
+    '/opt/avr-gcc-10.1.0-x64-linux'            \
     '/opt/avr-gcc-11.1.0-x64-linux'            \
+  (*'/opt/avr-gcc-12.1.0-x64-linux'*)          \
+  (*'/opt/avr-gcc-13.2.0-x64-linux'*)          \
     '/opt/avr-gcc-14.1.0-x64-linux'            \
     '/opt/avr-gcc-15.2.0-x64-linux'            \
+    '/opt/avr-gcc-16.1.0-x64-linux'            \
 } )
 
+# Prefer AVR-GCC 13.x for this MCU family - although AVR-GCC 12+ should work
 EXCLUDE_AVR_GCC_CUSTOM_DIRS_SX := $ftpseps( {  \
+    '/opt/avr-gcc-4.4.2'                       \
+    '/opt/avr-gcc-8.3.0-x64-linux'             \
+    '/opt/avr-gcc-9.2.0-x64-linux'             \
+    '/opt/avr-gcc-10.1.0-x64-linux'            \
     '/opt/avr-gcc-11.1.0-x64-linux'            \
     '/opt/avr-gcc-12.1.0-x64-linux'            \
+  (*'/opt/avr-gcc-13.2.0-x64-linux'*)          \
     '/opt/avr-gcc-14.1.0-x64-linux'            \
+    '/opt/avr-gcc-15.2.0-x64-linux'            \
+    '/opt/avr-gcc-16.1.0-x64-linux'            \
 } )
 #*)
 
@@ -136,6 +159,7 @@ const BoardAICEMode := 'isp'  (* 1 *) \
 #                      1  2  3     4    5    6    7    8    9    10
 const SelBoardN     := 6 -32 da128 da32 db32 dd32 du32 ea32 eb32 sd32
 const SelBoardX     := ${SelBoardN}<7>
+
 (*
 make xmavrtest && diff 1-TestData/PTest1X.Blink-ATmega4808.cpp.hex ../test/src/cpp_atmega/build/main.hex
 make xmavrtest && diff 1-TestData/PTest1X.Blink-ATmega32A.cpp.hex  ../test/src/cpp_atmega/build/main.hex
